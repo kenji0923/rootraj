@@ -1,0 +1,20 @@
+<map id="/home/runner/work/rootraj/rootraj/src/core/include/rootraj/trajectory.h" name="/home/runner/work/rootraj/rootraj/src/core/include/rootraj/trajectory.h">
+<area shape="rect" id="Node000001" title="Format&#45;agnostic trajectory data types and the reader interface." alt="" coords="359,5,551,60"/>
+<area shape="rect" id="Node000002" href="$core_2include_2rootraj_2rootraj_8h.html" title="Umbrella header for the compiled rootraj library." alt="" coords="5,211,197,265"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="345,49,265,71,226,88,190,110,165,133,144,160,115,212,110,209,139,157,161,129,186,106,223,84,263,66,344,44"/>
+<area shape="rect" id="Node000004" href="$simion__reader_8h.html" title="Trajectory reader for SIMION trajectory&#45;recording CSV files." alt="" coords="200,108,392,163"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="404,69,339,110,336,106,401,65"/>
+<area shape="rect" id="Node000005" href="$simion__reader_8cpp.html" title="Implementation of the SIMION trajectory CSV reader." alt="" coords="221,211,413,265"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="447,75,431,119,406,164,383,191,357,213,354,209,379,187,402,161,426,117,442,73"/>
+<area shape="rect" id="Node000006" href="$rootraj_8h_source.html" title=" " alt="" coords="437,218,629,258"/>
+<area shape="poly" id="edge10_Node000001_Node000006" title=" " alt="" coords="472,72,529,217,524,219,467,74"/>
+<area shape="rect" id="Node000007" href="$plane__analysis_8cpp.html" title="Implementation of plane&#45;crossing analysis." alt="" coords="517,108,709,163"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="509,65,573,106,570,110,506,69"/>
+<area shape="rect" id="Node000008" href="$trajectory_8cpp.html" title="Implementation of format&#45;agnostic trajectory helpers." alt="" coords="733,115,949,155"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="565,60,770,113,768,118,563,65"/>
+<area shape="rect" id="Node000003" href="$example__plane__analysis_8cpp.html" title="Minimal command&#45;line example of the rootraj plane analysis." alt="" coords="5,313,197,368"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="104,279,104,313,99,313,99,279"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="234,171,153,213,151,208,232,167"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="307,175,314,210,309,211,302,177"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="371,165,490,215,488,220,369,170"/>
+</map>

@@ -1,0 +1,22 @@
+<map id="/home/runner/work/rootraj/rootraj/src/core/simion_reader.cpp" name="/home/runner/work/rootraj/rootraj/src/core/simion_reader.cpp">
+<area shape="rect" id="Node000001" title="Implementation of the SIMION trajectory CSV reader." alt="" coords="271,5,463,60"/>
+<area shape="rect" id="Node000002" href="$simion__reader_8h.html" title="Trajectory reader for SIMION trajectory&#45;recording CSV files." alt="" coords="93,108,267,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="311,62,218,105,216,100,309,58"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,181,64,207"/>
+<area shape="poly" id="edge10_Node000001_Node000004" title=" " alt="" coords="271,42,224,50,175,64,127,83,83,110,59,138,45,169,40,167,55,135,80,106,124,78,173,59,223,45,270,37"/>
+<area shape="rect" id="Node000005" href="$trajectory_8h.html" title="Format&#45;agnostic trajectory data types and the reader interface." alt="" coords="186,181,329,207"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="351,62,275,172,271,169,346,59"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="281,255,343,280"/>
+<area shape="poly" id="edge11_Node000001_Node000006" title=" " alt="" coords="368,61,360,128,343,207,327,244,323,241,337,206,355,127,362,60"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="405,108,491,133"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="393,58,429,96,425,100,390,62"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="516,108,591,133"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="425,58,517,100,515,105,423,62"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="615,108,702,133"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="457,58,608,102,606,107,455,63"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="89,181,162,207"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="173,135,145,172,140,169,169,132"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="158,136,72,178,69,173,155,131"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="194,131,236,170,233,174,191,135"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="268,205,297,242,293,245,264,209"/>
+</map>

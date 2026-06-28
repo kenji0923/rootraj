@@ -1,0 +1,16 @@
+<map id="/home/runner/work/rootraj/rootraj/src/core/include/rootraj/plane_graphics.h" name="/home/runner/work/rootraj/rootraj/src/core/include/rootraj/plane_graphics.h">
+<area shape="rect" id="Node000001" title="Build ROOT graphs from plane&#45;crossing analysis results." alt="" coords="5,5,197,60"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="15,181,78,207"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,62,63,84,51,109,45,139,46,167,41,167,40,138,45,107,58,81,74,59"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="61,108,142,133"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="104,60,104,94,99,94,99,60"/>
+<area shape="rect" id="Node000004" href="$plane__analysis_8h.html" title="Plane&#45;crossing analysis of ion trajectories." alt="" coords="167,108,345,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="150,58,225,99,222,104,147,62"/>
+<area shape="poly" id="edge6_Node000004_Node000002" title=" " alt="" coords="223,136,92,180,90,175,222,131"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="125,181,203,207"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="243,135,191,175,188,171,240,131"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="227,181,285,207"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="259,134,259,168,253,168,253,134"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="309,181,400,207"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="273,131,329,171,326,175,270,136"/>
+</map>

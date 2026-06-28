@@ -1,0 +1,28 @@
+<map id="/home/runner/work/rootraj/rootraj/src/core/include/rootraj/rootraj.h" name="/home/runner/work/rootraj/rootraj/src/core/include/rootraj/rootraj.h">
+<area shape="rect" id="Node000001" title="Umbrella header for the compiled rootraj library." alt="" coords="187,5,379,60"/>
+<area shape="rect" id="Node000002" href="$trajectory_8h.html" title="Format&#45;agnostic trajectory data types and the reader interface." alt="" coords="134,181,277,207"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="272,61,219,170,215,168,267,59"/>
+<area shape="rect" id="Node000004" href="$simion__reader_8h.html" title="Trajectory reader for SIMION trajectory&#45;recording CSV files." alt="" coords="5,108,179,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="226,63,131,105,129,100,223,58"/>
+<area shape="rect" id="Node000007" href="$plane__analysis_8h.html" title="Plane&#45;crossing analysis of ion trajectories." alt="" coords="459,181,637,207"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="380,57,431,78,480,106,512,136,536,168,532,171,508,140,477,110,429,82,378,62"/>
+<area shape="rect" id="Node000010" href="$plane__graphics_8h.html" title="Build ROOT graphs from plane&#45;crossing analysis results." alt="" coords="288,108,467,133"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="313,58,356,97,353,101,310,62"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="283,255,346,280"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="224,204,287,245,284,249,221,209"/>
+<area shape="poly" id="edge6_Node000004_Node000002" title=" " alt="" coords="112,131,177,172,174,176,109,136"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="37,181,110,207"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="91,134,82,169,77,168,86,133"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="85,255,144,280"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="73,136,53,149,34,167,24,186,23,195,26,205,47,230,74,247,71,252,44,234,22,208,18,196,19,184,30,163,49,145,70,131"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="511,209,360,255,358,250,510,204"/>
+<area shape="poly" id="edge9_Node000007_Node000006" title=" " alt="" coords="479,209,158,262,158,256,478,204"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="455,255,532,280"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="541,209,513,245,508,242,537,205"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="556,255,647,280"/>
+<area shape="poly" id="edge11_Node000007_Node000009" title=" " alt="" coords="559,205,587,242,582,245,555,209"/>
+<area shape="poly" id="edge13_Node000010_Node000003" title=" " alt="" coords="371,135,342,182,323,242,318,240,338,180,366,132"/>
+<area shape="poly" id="edge15_Node000010_Node000007" title=" " alt="" coords="406,131,509,174,507,178,404,136"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="353,181,434,207"/>
+<area shape="poly" id="edge14_Node000010_Node000011" title=" " alt="" coords="383,133,390,168,385,169,377,134"/>
+</map>

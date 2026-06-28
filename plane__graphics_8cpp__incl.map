@@ -1,0 +1,31 @@
+<map id="/home/runner/work/rootraj/rootraj/src/core/plane_graphics.cpp" name="/home/runner/work/rootraj/rootraj/src/core/plane_graphics.cpp">
+<area shape="rect" id="Node000001" title="Implementation of graph builders for plane&#45;crossing results." alt="" coords="326,5,518,60"/>
+<area shape="rect" id="Node000002" href="$plane__graphics_8h.html" title="Build ROOT graphs from plane&#45;crossing analysis results." alt="" coords="74,108,253,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="344,63,211,106,210,101,342,58"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,255,68,280"/>
+<area shape="poly" id="edge13_Node000001_Node000003" title=" " alt="" coords="326,45,251,54,173,68,107,87,81,98,64,110,44,139,35,174,33,210,35,241,30,241,27,210,29,174,39,137,60,106,79,93,105,82,172,63,250,49,326,40"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="277,181,359,207"/>
+<area shape="poly" id="edge15_Node000001_Node000004" title=" " alt="" coords="407,62,335,171,331,168,403,59"/>
+<area shape="rect" id="Node000005" href="$plane__analysis_8h.html" title="Plane&#45;crossing analysis of ion trajectories." alt="" coords="74,181,253,207"/>
+<area shape="poly" id="edge9_Node000001_Node000005" title=" " alt="" coords="383,62,266,136,196,177,193,172,263,131,380,58"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="273,255,331,280"/>
+<area shape="poly" id="edge12_Node000001_Node000007" title=" " alt="" coords="422,61,407,130,393,170,374,208,355,231,333,249,330,245,351,227,369,205,388,168,402,129,416,60"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="378,255,469,280"/>
+<area shape="poly" id="edge17_Node000001_Node000008" title=" " alt="" coords="425,60,426,241,421,241,419,60"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="485,108,548,133"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="453,58,496,97,492,101,449,62"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="572,108,659,133"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="482,58,578,100,576,105,480,63"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="683,108,753,133"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="513,58,671,103,669,108,512,63"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="777,108,851,133"/>
+<area shape="poly" id="edge16_Node000001_Node000012" title=" " alt="" coords="519,52,764,105,762,110,518,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="132,136,96,155,64,183,49,212,42,241,37,240,44,210,60,180,93,150,130,131"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="189,131,281,173,279,178,187,136"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="166,134,166,168,161,168,161,134"/>
+<area shape="poly" id="edge7_Node000005_Node000003" title=" " alt="" coords="144,209,71,250,68,245,142,204"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="125,255,202,280"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="166,207,166,241,161,241,161,207"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="187,204,268,246,266,251,184,209"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="206,204,369,248,367,254,204,209"/>
+</map>
